@@ -1,0 +1,5 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_PASSWORD: dev, POSTGRES_DB: app }
+    ports: ["5432:5432"]

@@ -1,0 +1,23 @@
+{
+  "name": "notify-reliable-sender",
+  "version": "1.0.0",
+  "description": "A message sender that never sends twice and never loses a message: idempotent API, Postgres queue with SKIP LOCKED workers, backoff retries, dead state.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "load": "tsx scripts/load.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
